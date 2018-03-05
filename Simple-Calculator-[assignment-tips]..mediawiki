@@ -1,0 +1,13 @@
+1. add 4 Button in MainActivity.<br>
+2. create 4 other empty activity.<br>
+3. to navigate between MainActivity and other use Intent.
+    example:
+     Button id: [openSum] for open SumActivity
+     in activity_main.xml  set attribute for Button [Id: sum] android:onClick="openSum"
+     openSum is a method will create in MainActivity.java
+     to Create a openSum() method 
+     just select openSum attribute in activity_main.xml for button sum and press ALT+ENTER Key
+     and chose Create openSum(View)
+     in onCreate() method.
+     Declare 
+
